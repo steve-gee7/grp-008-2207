@@ -1,0 +1,115 @@
+﻿HOTEL BOOKING AND MANAGEMENT SYSTEM
+PHASE ONE: VARIABLE NAMING AND DATA TYPES
+
+1. LOGIN AND USER AUTHENTICATION
+
+UserID - Integer
+'Integer is used because the user ID is a whole number.
+
+Username - String
+'String is used because usernames contain letters and may contain numbers.
+
+Password - String
+'String is used because passwords may contain letters, numbers and special characters.
+
+UserRole - String
+'String is used because roles have descriptive names such as Admin and Receptionist.
+
+
+2. GUEST MANAGEMENT
+
+GuestID - Integer
+'Integer is used because the guest ID is a whole number.
+
+GuestName - String
+'String is used because names contain text.
+
+GuestPhone - String
+'String is used because phone numbers may contain leading zeros and country codes.
+
+GuestEmail - String
+'String is used because email addresses contain letters and special characters.
+
+GuestAddress - String
+'String is used because addresses contain both letters and numbers.
+
+
+3. ROOM MANAGEMENT
+
+RoomID - Integer
+'Integer is used because the room ID is a whole number.
+
+RoomNumber - String
+'String is used because room numbers may contain letters and numbers.
+
+RoomType - String
+'String is used because room types are descriptive names.
+
+RoomPrice - Decimal
+'Decimal is used because room prices involve monetary values.
+
+RoomStatus - String
+'String is used because room status contains values such as Available or Occupied.
+
+
+4. BOOKING MANAGEMENT
+
+BookingID - Integer
+'Integer is used because the booking ID is a whole number.
+
+BookingDate - Date
+'Date is used because it stores the date a booking is made.
+
+CheckInDate - Date
+'Date is used because it stores the guest arrival date.
+
+CheckOutDate - Date
+'Date is used because it stores the guest departure date.
+
+NumberOfGuests - Integer
+'Integer is used because the number of guests is a whole number.
+
+BookingStatus - String
+'String is used because booking status contains values such as Confirmed or Cancelled.
+
+
+5. CHECK-IN AND CHECK-OUT
+
+CheckInStatus - String
+'String is used because it stores descriptive check-in information.
+
+CheckOutStatus - String
+'String is used because it stores descriptive check-out information.
+
+
+6. HOUSEKEEPING
+
+HousekeepingStatus - String
+'String is used because it stores cleaning statuses such as Clean or Dirty.
+
+CleaningStaff - String
+'String is used because staff names contain text.
+
+
+7. BILLING AND PAYMENTS
+
+BillID - Integer
+'Integer is used because the bill ID is a whole number.
+
+TotalAmount - Decimal
+'Decimal is used because the total bill involves monetary calculations.
+
+AmountPaid - Decimal
+'Decimal is used because payment amounts involve monetary values.
+
+Balance - Decimal
+'Decimal is used because the outstanding balance involves monetary calculations.
+
+PaymentMethod - String
+'String is used because payment methods have descriptive names such as Cash or M-Pesa.
+
+PaymentStatus - String
+'String is used because payment status contains values such as Paid or Pending.
+
+PaymentDate - Date
+'Date is used because it stores the date a payment is made.
