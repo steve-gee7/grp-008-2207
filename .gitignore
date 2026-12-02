@@ -1,0 +1,15 @@
+# Visual Studio files
+.vs/
+*.user
+*.suo
+
+# Build output
+[Bb]in/
+[Oo]bj/
+
+# Temporary files
+*.tmp
+*.log
+
+# User-specific files
+*.cache
